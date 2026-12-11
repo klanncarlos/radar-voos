@@ -1,7 +1,7 @@
 {
   "_rotation": {
-    "supabase_1": 0,
-    "supabase_2": 1,
+    "supabase_1": 2,
+    "supabase_2": 0,
     "supabase_3": 0,
     "supabase_4": 0
   },
@@ -15,30 +15,30 @@
     "last_alert_price": 2542.0
   },
   "supabase_2": {
-    "last_price": 3808.0,
+    "last_price": 2538.0,
     "lowest_price": 2066.0,
     "last_route": "CWB-BRC",
-    "last_departure": "2027-06-08",
-    "last_return": "2027-06-12",
-    "updated_at": "2026-12-10T01:22:00.438143+00:00",
-    "last_alert_price": 2511.0
+    "last_departure": "2027-06-07",
+    "last_return": "2027-06-13",
+    "updated_at": "2026-12-11T04:15:56.708631+00:00",
+    "last_alert_price": 2538.0
   },
   "supabase_3": {
-    "last_price": 6043.0,
+    "last_price": 6009.0,
     "lowest_price": 5463.0,
     "last_route": "CWB-MAD",
     "last_departure": "2027-05-02",
     "last_return": "2027-05-31",
-    "updated_at": "2026-12-10T01:22:26.556276+00:00",
+    "updated_at": "2026-12-11T04:16:02.587730+00:00",
     "last_alert_price": 5463.0
   },
   "supabase_4": {
-    "last_price": 6043.0,
+    "last_price": 6009.0,
     "lowest_price": 5463.0,
     "last_route": "CWB-MAD",
     "last_departure": "2027-05-02",
     "last_return": "2027-05-31",
-    "updated_at": "2026-12-10T01:22:26.654279+00:00",
+    "updated_at": "2026-12-11T04:16:02.657161+00:00",
     "last_alert_price": 5463.0
   }
 }
